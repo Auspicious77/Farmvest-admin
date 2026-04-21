@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Nestly",
+    "slug": "nestly",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#10B981"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nestly.app",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Use Face ID to authenticate",
+        "NSCameraUsageDescription": "Allow camera access to upload profile picture",
+        "NSPhotoLibraryUsageDescription": "Allow photo library access to select profile picture"
+      }
+    },
+    "android": {
+      "package": "com.nestly.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "USE_FINGERPRINT",
+        "USE_BIOMETRIC"
+      ]
+    },
+    "web": {},
+    "plugins": [
+      "expo-notifications",
+      "expo-secure-store"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}
